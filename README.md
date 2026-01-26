@@ -1,25 +1,25 @@
-User Cards Project
+👤 User Cards Project
 
-Simple web project that shows user profile cards and allows live search using JavaScript.
+A simple web project that displays user profile cards with live search functionality.
 
-Features:
+✨ Features:
 - Dynamic user cards
-- Live search
-- Blur background effect
-- Clean UI
-- Real-time filtering
+-  Live search
+-  Blur background effect
+-  Clean UI
+-  Real-time filtering
 
-Technologies:
-HTML
-CSS
-JavaScript
+🛠 Technologies:
+HTML  
+CSS  
+JavaScript  
+ 
+📚 Learning:
+DOM manipulation  
+Event listeners  
+Array filter  
+Dynamic UI creation  
+Live search logic  
 
-Learning:
-DOM manipulation
-Event listeners
-Array filter
-Dynamic UI creation
-Live search logic
-
-Author:
+👩‍💻 Author:
 Niveditha N
