@@ -7,12 +7,7 @@ A simple web project that displays user profile cards with live search functiona
 -  Live search
 -  Blur background effect
 -  Clean UI
--  Real-time filtering
-
-🛠 Technologies:
-HTML  
-CSS  
-JavaScript  
+-  Real-time filtering 
  
 📚 Learning:
 DOM manipulation  
