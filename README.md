@@ -16,5 +16,4 @@ Array filter
 Dynamic UI creation  
 Live search logic  
 
-👩‍💻 Author:
-Niveditha N
+
